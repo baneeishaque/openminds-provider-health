@@ -1,0 +1,9 @@
+[project]
+name = "openminds-provider-health"
+version = "0.1.0"
+description = "Scheduled health checks for the OpenMinds OpenCode provider"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["scripts/openminds/tests"]

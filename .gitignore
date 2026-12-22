@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+state/live/
+state/balance*.json
+scratch/
+.DS_Store
